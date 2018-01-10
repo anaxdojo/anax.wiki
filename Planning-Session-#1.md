@@ -1,4 +1,4 @@
-The following targets (milestones) are part of what we call Stevia v2.0
+The following targets (milestones) are part of what we call Anax v1.0
 
 * Spring 5 / Spring Boot / Java 8+
   * Spring 5 - update from Spring 3 and xml dependencies to a more consistent Annotations-based config
@@ -6,17 +6,17 @@ The following targets (milestones) are part of what we call Stevia v2.0
   * Java 8 / lambdas usage or other new features (e.g. nio2)
   * Module and dependencies breakdown which provides a single dependency customised for specific browser; core remains the same
 * Remove Test Frameworks Dependency
-  * Stevia annotations for @TestMethod / @SetupMethod / @TearDownMethod (own testing framework)
-  * Stevia JSON data provider annotation @DataProvider
-  * Stevia Parallel support @ParallelExecution( closeOnExit = true, classes={ }, additionalProperties={} ) 
-  * Stevia context updates to read/support environment
-  * Stevia Soft Assertions
+  * Anax annotations for @TestMethod / @SetupMethod / @TearDownMethod (own testing framework)
+  * Anax JSON data provider annotation @DataProvider
+  * Anax Parallel support @ParallelExecution( closeOnExit = true, classes={ }, additionalProperties={} ) 
+  * Anax context updates to read/support environment
+  * Anax Soft Assertions
 * Support of external tools for reporting (e.g. Allure)
   * Text execution listener to produce JUnit-compatible xml files
   * Screenshot of browser if supported 
 * Support for API testing
   * Use of a web controller without a browser driver, e.g. WebControllerWithoutBrowser
-* Stevia API cleanup
+* API cleanup
   * Remove of methods that are old and not used anymore
 * Mobile testing support
   * Support for Selenium mobile drivers 

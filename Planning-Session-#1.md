@@ -16,7 +16,5 @@ The following targets (milestones) are part of what we call Anax v1.0
   * Screenshot of browser if supported 
 * Support for API testing
   * Use of a web controller without a browser driver, e.g. WebControllerWithoutBrowser
-* API cleanup
-  * Remove of methods that are old and not used anymore
 * Mobile testing support
   * Support for Selenium mobile drivers 

@@ -6,11 +6,11 @@ Origin: ἄναξ (pronounced: /á.naks/ → /ˈa.naks/ → /ˈa.naks/) is a Gre
 
 ## Anax, explained
 
-Anax is a testing framework that closely resembles JUnit and TestNG. It does not depend on any of those and prefers to be launched as a standalone, spring boot application. Check this [youtube video](https://www.youtube-nocookie.com/embed/HeT7uZXSblM?rel=0) for a quick overview of execution.
+Anax is a testing framework that closely resembles JUnit and TestNG. It does not depend on any of those and prefers to be launched as a standalone, spring boot application. Check this [youtube video](https://www.youtube-nocookie.com/embed/HeT7uZXSblM?rel=0) for a quick overview of execution. Of course, you can always run anax projects within your maven build. Further details will be found in the wiki.
 
 # How to work with Anax
 
-TBC
+We have created a 10m quick guide. Read on [Setting up an Anax project (10m guide)](https://github.com/thanosa75/anax/wiki/10m-AnaxSetup)
 
 # Development notes
 

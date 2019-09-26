@@ -12,6 +12,8 @@ Anax is a testing framework that closely resembles JUnit and TestNG. It does not
 
 We have created a 10m quick guide. Read on [Setting up an Anax project (10m guide)](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m)
 
+For a more detailed and feature full explanation of what Anax is, you need to see the [Anax explained](https://github.com/thanosa75/anax/wiki/Anax-Explained) page.
+
 # Development notes
 
 [Planning Session 1](https://github.com/thanosa75/anax/wiki/Planning-Session-%231)

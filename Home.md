@@ -14,3 +14,6 @@ We have created a 10m quick guide. Read on [Setting up an Anax project (10m guid
 
 For a more detailed and feature full explanation of what Anax is, you need to see the [Anax explained](https://github.com/thanosa75/anax/wiki/Anax-Explained) page.
 
+# Technical Rundown of features
+
+Anax uses custom Annotations to remove any xml configuration or external testing framework dependencies. The annotations are described here: [Anax Annotations](https://github.com/thanosa75/anax/wiki/Anax-Annotations)

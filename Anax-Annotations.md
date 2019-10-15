@@ -54,7 +54,7 @@ This annotation is used to mark the execution of a list of methods before the ex
 
 Example:
 ```java
-@AnaxTestStep(description = "Given then ")
+@AnaxTestStep()
 @AnaxPreCondition(methodNames = {"preCondition1","preCondition2"})
 public void test_step1(){
 }

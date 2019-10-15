@@ -42,6 +42,12 @@ The above class provides to the test step method a list of TestDataObj. The test
 * String datasupplier is used to supply data to the test step
 Example:
 ```java
+@AnaxTestStep(ordering = 7, datasupplier="testGoogle1DataSupplier")
+public void test_step7(Supplier<String> myString){
+    log.info("Class1: Test step6");
+    System.out.println(myString.get());
+}
+
 @Service
 public class TestGoogle1DataSupplier implements DataSupplier {
     @Override
@@ -58,4 +64,4 @@ public class TestGoogle1DataSupplier implements DataSupplier {
     }
 }
 ```
-The above class provides to the test step method a list of TestDataObj. The test step method will execute sequencial for every element in the list with input to the method ```TestDataObj myDataObj```
+The above class provides to the test step method a stream of Suppliers. The test step method will execute sequencial for every element in the stream with input to the method ```TestDataObj myDataObj```

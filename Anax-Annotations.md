@@ -16,7 +16,7 @@ public void create(){
 * ordering is used to provide the execution sequence for the before steps. The default value is 0 which means that the before steps are unordered or physically ordered as they are discovered.
 
 ## @AnaxTest
-This annotation is used to mark a Spring bean as a test scenario.
+This annotation is used to mark a Spring bean as a test case. A Test case is a set of test steps and their pre and post conditions in which the exit condition of the previous test step is the input condition for the current test step.
 
 Example:
 ```java

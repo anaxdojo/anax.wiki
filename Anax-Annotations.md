@@ -46,6 +46,7 @@ Example:
 public void clean(){
     log.info("Clean created data");
 }
+```
 This annotation accepts no parameters
 
 ## @AnaxPreCondition

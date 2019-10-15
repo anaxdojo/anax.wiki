@@ -1,10 +1,13 @@
-# ANNOTATIONS
 ## @AnaxBeforeTest
 
 ## @AnaxTest
+
 ## @AnaxAfterTest
+
 ## @AnaxPreCondition
+
 ## @AnaxPostCondition
+
 ## @AnaxTestStep
 This annotation is used to specify a method that constitutes a step within a test execution.
 

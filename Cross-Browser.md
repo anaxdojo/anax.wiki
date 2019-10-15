@@ -1,6 +1,6 @@
 For Cross-browser testing, Anax provides a maven module to use utilizing Saucelabs.
 
-## API Examples and discussion of usage
+## Cross-browser Examples and discussion of usage
 
 In order to use the Cross-browser maven module the following should be included to the test module pom.xml
 ```xml

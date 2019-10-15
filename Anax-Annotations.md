@@ -20,6 +20,7 @@ public void test_step6(TestDataObj myDataObj){
 * String description is used to provide a description for the step that is reflected at the Allure report
 * Boolean skip is used to skip the test step execution
 * String dataprovider is a class used to supply data to the test step
+
 Example:
 ```java
 @Service
@@ -40,6 +41,7 @@ public class TestGoogle1DataProvider<TestDataObj> implements DataProvider {
 ```
 The above class provides the test step method a list of TestDataObj. The test step method will execute sequentially for every element in the list with input to the method ```TestDataObj myDataObj```  
 * String datasupplier is used to supply data to the test step
+
 Example:
 ```java
 @AnaxTestStep(ordering = 7, datasupplier="testGoogle1DataSupplier")

@@ -16,6 +16,12 @@ public void create(){
 * ordering is used to provide the execution sequence for the before steps. The default value is 0 which means that the before steps are unordered or physically ordered as they are discovered.
 
 ## @AnaxTest
+This annotation is used to mark a Spring bean as a test scenario.
+
+Example:
+```java
+
+```
 
 ## @AnaxAfterTest
 

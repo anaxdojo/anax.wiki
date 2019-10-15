@@ -5,7 +5,7 @@ For web-based apps, Anax provides two maven modules for testing using Chrome and
 ## Chrome Examples and discussion of usage
 In order to use Chrome as the browser for testing, the [Chromedriver](https://chromedriver.chromium.org/) should be installed with the appropriate version according to the browser version.
 
-In order to use the Chrome maven module the following should be included to the test module pom
+In order to use the Chrome maven module the following should be included to the test module pom.xml
 ```xml
 <dependency>
     <groupId>org.anax.framework</groupId>

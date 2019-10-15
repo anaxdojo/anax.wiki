@@ -1,5 +1,5 @@
 ## @AnaxBeforeTest
-This annotation is used to mark a method execution before the start of the test steps execution. Typical usage could be the cleaning of a database or the initialization of test data.
+This annotation is used to mark a method execution before the start of any test step execution including test step preconditions. Typical usage could be the cleaning of a database or the initialization of test data.
 
 Example:
 ```java
@@ -38,6 +38,15 @@ public class TestGoogle1 {
 * priority is used to specify the test execution order within a suite
 
 ## @AnaxAfterTest
+This annotation is used to mark a method execution after the end of all test steps executions and the test step postconditions. Typical usage could be the cleaning of a database or housekeeping tasks.
+
+Example:
+```java
+@AnaxAfterTest
+public void clean(){
+    log.info("Clean created data");
+}
+This annotation accepts no parameters
 
 ## @AnaxPreCondition
 

@@ -89,7 +89,7 @@ public void postCondition2(){
 }
 ```
 * skip is used to skip the test step precondition execution; if skip=true, the step will not be executed.
-* methodNames is used to mark the list of methods to be executed before the execution of the current test step
+* methodNames is used to mark the list of methods to be executed before the execution of the current test step.
 
 ## @AnaxTestStep
 This annotation is used to specify a method that constitutes a step within a test execution.

@@ -18,12 +18,4 @@ For a more detailed and feature full explanation of what Anax is, you need to se
 
 Anax uses custom Annotations to remove any xml configuration or external testing framework dependencies. The annotations are described here: [Anax Annotations](https://github.com/thanosa75/anax/wiki/Anax-Annotations)
 
-Anax uses maven modules to execute tests
-## Web-based apps
-  1. Chrome browser
-  2. Firefox browser
-* Desktop apps
-  1. Winium
-* Cross Browser Testing
-  1. Saucelabs
-*Api based tests
+Anax uses maven modules to execute tests for [Web-based](https://github.com/thanosa75/anax/wiki/Web-Apps) apps, [Desktop](https://github.com/thanosa75/anax/wiki/Decktop-Apps) apps, [API based](https://github.com/thanosa75/anax/wiki/API) tests, and [cross-browser](https://github.com/thanosa75/anax/wiki/Cross-Browser) testing

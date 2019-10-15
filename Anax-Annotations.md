@@ -1,4 +1,19 @@
 ## @AnaxBeforeTest
+This annotation is used to mark a method execution before the start of the test steps execution. Typical usage could be the cleaning of a database or the initialization of test data.
+
+Example:
+```java
+@AnaxBeforeTest
+    public void load(){
+        log.info("First");
+    }
+
+@AnaxBeforeTest(ordering = 1)
+    public void create(){
+        log.info("Second");
+    }
+```
+* ordering is used to provide the execution sequence for the before steps. The default value is 0 which means that the before steps are unordered or physically ordered as they are discovered.
 
 ## @AnaxTest
 

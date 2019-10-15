@@ -10,7 +10,13 @@ Anax is a testing framework that closely resembles JUnit and TestNG. It does not
 
 # How to work with Anax
 
-We have created a 10m quick guide. Read on [Setting up an Anax project (10m guide)](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m)
+Anax "under the hood" uses the following software:
+* SpringBoot 
+* Selenium
+
+It follows a long-established strategy for creating tests, based on the [Page Objects](https://github.com/thanosa75/anax/wiki/Page-Objects) methodology. 
+
+For the anxious to start, we have a 10' quick guide. Read on [Setting up an Anax project (10' guide)](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m)
 
 For a more detailed and feature full explanation of what Anax is, you need to see the [Anax explained](https://github.com/thanosa75/anax/wiki/Anax-Explained) page.
 

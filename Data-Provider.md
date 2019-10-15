@@ -3,7 +3,7 @@
 
 ## What is a Data Provider?
 
-A data provider is a Spring bean that provides input for test steps, usually retrieved from a data source (could be a database, a text file or other source of information), for (Data-driven)[https://www.softwaretestinghelp.com/data-driven-testing/] testing.
+A data provider is a Spring bean that provides input for test steps, usually retrieved from a data source (could be a database, a text file or other source of information), [Data-Driven](https://www.softwaretestinghelp.com/data-driven-testing/) testing.
 
 The interface is:
 

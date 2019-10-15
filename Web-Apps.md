@@ -14,6 +14,7 @@ In order to use the Chrome maven module the following should be included to the 
 
 ## Firefox Examples and discussion of usage
 In order to use Firefox as the browser for testing, the [Geckodriver](https://github.com/mozilla/geckodriver) should be installed with the appropriate version according to the browser version.
+
 In order to use the Chrome maven module the following should be included to the test module pom.xml
 ```xml
 <dependency>

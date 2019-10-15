@@ -19,7 +19,25 @@ public void test_step6(TestDataObj myDataObj){
 * Int ordering is used to provide the execution sequence for the test step. The default value is 0
 * String description is used to provide a description for the step that is reflected at the Allure report
 * Boolean skip is used to skip the test step execution
-* String dataprovider is used to supply data to the test step  
+* String dataprovider is used to supply data to the test step
+
+```java
+@Service
+public class TestGoogle1DataProvider<TestDataObj> implements DataProvider {
+    @Override
+    public List<TestDataObj> provideTestData() {
+        return (List<TestDataObj>) Arrays.asList(org.anax.framework.examples.demotestapp.tests.TestDataObj.builder()
+                .name("George")
+                .age(46)
+                .birthday(new Date()).build(),
+                org.anax.framework.examples.demotestapp.tests.TestDataObj.builder()
+                        .name("validationTests")
+                        .age(42)
+                        .birthday(new Date()).build()
+                );
+    }
+}
+```
 * String datasupplier is used to supply data to the test step
 
 

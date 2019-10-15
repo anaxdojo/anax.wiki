@@ -22,22 +22,4 @@ public void test_step6(TestDataObj myDataObj){
 * dataprovider is a Service class (Spring bean) that implements the DataProvider interface (see [Data Provider](https://github.com/thanosa75/anax/wiki/Data-Provider)
 * datasupplier is a Service class (Spring bean) that implements the DataSupplier interface (see [Data Supplier](https://github.com/thanosa75/anax/wiki/Data-Supplier)
 
-Example:
-```java
-@Service
-public class TestGoogle1DataProvider<Data> implements DataProvider {
-    @Override
-    public List<Data> provideTestData() {
-        return (List<Data>) Arrays.asList(Data.builder()
-                .name("George")
-                .age(46)
-                .birthday(new Date()).build(),
-                Data.builder()
-                .name("validationTests")
-                .age(42)
-                .birthday(new Date()).build()
-                );
-    }
-}
-```
-The Spring Bean shown above provides the test step method a list of Data objects. The concept of DataProvider and DataSupplier is discussed in detail in the relevant pages. 
+The concept of DataProvider and DataSupplier is discussed in detail in the relevant pages. 

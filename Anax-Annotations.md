@@ -1,6 +1,11 @@
 Table of Contents
-[@AnaxBeforeTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxbeforetest)
 
+1. [@AnaxBeforeTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxbeforetest)
+2. [@AnaxTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxtest)
+3. [@AnaxAfterTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxaftertest)
+4. [@AnaxPreCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxprecondition)
+5. [@AnaxPostCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxpostcondition)
+6. [@AnaxTestStep](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxteststep)
 
 
 

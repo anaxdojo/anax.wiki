@@ -14,7 +14,7 @@ Anax "under the hood" uses the following software:
 * SpringBoot 
 * Selenium
 
-It follows a long-established strategy for creating tests, based on the [Page Objects](https://github.com/thanosa75/anax/wiki/Page-Objects) methodology. 
+It follows a long-established strategy for creating tests, based on the [Page Objects](https://github.com/SeleniumHQ/selenium/wiki/PageObjects) methodology. 
 
 For the anxious to start, we have a 10' quick guide. Read on [Setting up an Anax project (10' guide)](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m)
 

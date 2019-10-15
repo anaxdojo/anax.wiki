@@ -18,4 +18,4 @@ In order to use the saucelabs service the following params should be set to appl
 * sauce.lab.browser defaults is Chrome
 * sauce.lab.browser.version default is 76
 * sauce.lab.browser.version default is macOS 10.13
-
+* anax.target.url default is http://www.google.com

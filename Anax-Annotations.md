@@ -40,3 +40,22 @@ public class TestGoogle1DataProvider<TestDataObj> implements DataProvider {
 ```
 The above class provides to the test step method a list of TestDataObj. The test step method will execute sequencial for every element in the list with input to the method ```TestDataObj myDataObj```  
 * String datasupplier is used to supply data to the test step
+Example:
+```java
+@Service
+public class TestGoogle1DataSupplier implements DataSupplier {
+    @Override
+    public Stream<Supplier> supplyResults() {
+        return Stream.of(
+                () -> {
+
+                    return "Hello";
+                },
+                () -> {
+                    return "World";
+                }
+        );
+    }
+}
+```
+The above class provides to the test step method a list of TestDataObj. The test step method will execute sequencial for every element in the list with input to the method ```TestDataObj myDataObj```

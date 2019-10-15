@@ -13,14 +13,18 @@ public interface DataProvider<T> {
 }
 ```
 
-An implementor will mark a Service Bean class with this interface, and provide a List of objects that will be supplied to the method (Test Step) for _one execution per object provided_
+An implementor will mark a Service Bean class with this interface, and provide a list of objects that will be supplied to the method (Test Step) for _one execution per object provided_
 
 ## Examples and discussion of usage
 
-
-
 Example:
 ```java
+@AnaxTestStep(ordering = 6, dataprovider="testGoogle1DataProvider")
+public void test_step6(Data myDataObj){
+    log.info("Class1: Test step6");
+    System.out.println(Data.name);
+}
+
 @Service
 public class TestGoogle1DataProvider<Data> implements DataProvider {
     @Override
@@ -39,6 +43,7 @@ public class TestGoogle1DataProvider<Data> implements DataProvider {
 ```
 The Spring Bean shown above provides the test step method a list of Data objects.
 
-The test step method will execute sequentially for every element in the list with input to the method ```TestDataObj myDataObj```  
-* String datasupplier is used to supply data to the test step
-
+The test step method will execute sequentially for every element in the list with input to the method 
+```java
+Data myDataObj
+```

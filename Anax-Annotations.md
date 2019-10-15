@@ -1,3 +1,9 @@
+Table of Contents
+[@AnaxBeforeTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations/#anaxbeforetest)
+
+
+
+
 ## @AnaxBeforeTest
 This annotation is used to mark a method execution before the start of any test step execution including test step preconditions. Typical usage could be the cleaning of a database or the initialization of test data.
 

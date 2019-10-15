@@ -50,8 +50,26 @@ public void clean(){
 This annotation accepts no parameters
 
 ## @AnaxPreCondition
+This annotation is used to mark the execution of a list of methods before the execution of a specific test step.
+
+Example:
+```java
+@AnaxTestStep(description = "Given then ")
+@AnaxPreCondition(methodNames = {"preCondition1","preCondition2"})
+public void test_step1(){
+}
+
+public void preCondition1(){
+        log.info("Class1: Runs once before test_step1");
+}
+
+public void preCondition2(){
+        log.info("Class1: Runs once before test_step1 and after method preCondition1");
+}
+```
 
 ## @AnaxPostCondition
+This annotation is used to mark the execution of a list of methods after the execution of a specific test step. A typical usage would be to bring the app to a specific state even if the test step failed
 
 ## @AnaxTestStep
 This annotation is used to specify a method that constitutes a step within a test execution.

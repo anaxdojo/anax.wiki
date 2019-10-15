@@ -20,8 +20,22 @@ This annotation is used to mark a Spring bean as a test scenario.
 
 Example:
 ```java
+@AnaxTest(description = "myTest",value="My test suite", priority=1)
+@Component
+public class TestGoogle1 {
+    @AnaxBeforeTest
+    public void load(){
 
+    }
+    @AnaxTestStep(description = "Given then ")
+    public void test_step1(){
+       
+    }
+}
 ```
+* description is used to provide a description for the test that is reflected at the Report engine (we propose that Allure Report module is included for reporting)
+* value is used to assign the test spring bean to a test suite. All tests belonging to the same test suite will be executed sequentially based on the priority. The default value is "Anax Default Suite" 
+* priority is used to specify the test execution order within a suite
 
 ## @AnaxAfterTest
 

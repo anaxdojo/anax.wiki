@@ -67,9 +67,29 @@ public void preCondition2(){
         log.info("Class1: Runs once before test_step1 and after method preCondition1");
 }
 ```
+* skip is used to skip the test step precondition execution; if skip=true, the step will not be executed.
+* methodNames is used to mark the list of methods to be executed before the execution of the current test step.
 
 ## @AnaxPostCondition
 This annotation is used to mark the execution of a list of methods after the execution of a specific test step. A typical usage would be to bring the app to a specific state even if the test step failed
+
+Example:
+```java
+@AnaxTestStep()
+@AnaxPostCondition(methodNames = {"postCondition1","postCondition2"})
+public void test_step1(){
+}
+
+public void postCondition1(){
+        log.info("Class1: Runs once after test_step1");
+}
+
+public void postCondition2(){
+        log.info("Class1: Runs once after test_step1 and after method postCondition1");
+}
+```
+* skip is used to skip the test step precondition execution; if skip=true, the step will not be executed.
+* methodNames is used to mark the list of methods to be executed before the execution of the current test step
 
 ## @AnaxTestStep
 This annotation is used to specify a method that constitutes a step within a test execution.

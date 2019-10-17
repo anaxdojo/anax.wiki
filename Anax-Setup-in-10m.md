@@ -3,6 +3,9 @@ Table of Contents
 1. [Create a parent project](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-parent-project)
 2. [Create a module for the runnable](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-module-for-the-runnable)
 3. [Create a module for the test code](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-module-for-the-test-code)
+4. [Parent Configuration](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#parent-configuration)
+5. [Chrome Runnable Configuration](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#chrome-runnable-configuration)
+6. [Test Case Configuration](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#test-case-configuration)
 
 The guide for setting up and using Anax will be based on IntelliJ, please feel free to use your preferred IDE.
 
@@ -96,7 +99,6 @@ public class MdeUi {
     }
 }
 ```
-
 
 ## Test Case Configuration
 

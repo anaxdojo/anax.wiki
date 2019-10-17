@@ -19,3 +19,11 @@ Finalize
 On the newly created project right click and create a new module
 
 ![image](https://user-images.githubusercontent.com/4051561/66999046-faf04600-f0dd-11e9-85bd-accbea521a62.png)
+
+As before select maven and the same java sdk as the parent project
+
+![image](https://user-images.githubusercontent.com/4051561/66997808-d4311000-f0db-11e9-9e53-2eb3468de1d8.png)
+
+On the next screen select ArtifactId (GroupId is already filled inherited from the parent project)
+
+![image](https://user-images.githubusercontent.com/4051561/67000047-c1b8d580-f0df-11e9-92af-44863a9fe15e.png)

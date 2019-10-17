@@ -48,14 +48,14 @@ On the parent project, add Anax repository
 
 ```xml
 <repositories>
-        <repository>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-            <id>bintray-thanosa75-maven</id>
-            <name>bintray</name>
-            <url>https://dl.bintray.com/thanosa75/maven</url>
-        </repository>
+    <repository>
+        <snapshots>
+            <enabled>false</enabled>
+        </snapshots>
+        <id>bintray-thanosa75-maven</id>
+        <name>bintray</name>
+        <url>https://dl.bintray.com/thanosa75/maven</url>
+    </repository>
 </repositories>
 ```
 
@@ -63,24 +63,33 @@ On the parent project, add Anax repository
 
 ```xml
 <dependencies>
-        <dependency>
-            <groupId>org.anax.framework</groupId>
-            <artifactId>anax-chrome</artifactId>
-            <version>${anax.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.anax.framework</groupId>
-            <artifactId>anax-allure</artifactId>
-            <version>${anax.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.myOrg</groupId>
-            <artifactId>myTestApp</artifactId>
-            <version>1.0-SNAPSHOT</version>
-        </dependency>
-    </dependencies>
+    <dependency>
+        <groupId>org.anax.framework</groupId>
+        <artifactId>anax-chrome</artifactId>
+        <version>${anax.version}</version>
+    </dependency>
+    <dependency>
+        <groupId>org.anax.framework</groupId>
+        <artifactId>anax-allure</artifactId>
+        <version>${anax.version}</version>
+    </dependency>
+    <dependency>
+        <groupId>org.myOrg</groupId>
+        <artifactId>myTestApp</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </dependency>
+</dependencies>
 ```
 
 ## Test Cose Configuration
 
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.anax.framework</groupId>
+        <artifactId>anax-core</artifactId>
+        <version>${anax.version}</version>
+    </dependency>
+</dependencies>
+```
 

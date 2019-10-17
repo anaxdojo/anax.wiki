@@ -17,3 +17,5 @@ Finalize
 ![image](https://user-images.githubusercontent.com/4051561/66998927-c54b5d00-f0dd-11e9-9a5f-13bfc3635dfd.png)
 
 On the newly created project right click and create a new module
+
+![image](https://user-images.githubusercontent.com/4051561/66999046-faf04600-f0dd-11e9-85bd-accbea521a62.png)

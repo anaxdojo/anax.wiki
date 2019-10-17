@@ -43,4 +43,20 @@ Finalize module creation
 
 ![image](https://user-images.githubusercontent.com/4051561/67000447-84a11300-f0e0-11e9-8cf3-bccb95c7c078.png)
 
+## Configuration
+On the parent project, add anax repository
+
+```xml
+<repositories>
+        <repository>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+            <id>bintray-thanosa75-maven</id>
+            <name>bintray</name>
+            <url>https://dl.bintray.com/thanosa75/maven</url>
+        </repository>
+</repositories>
+```
+
 

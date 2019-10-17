@@ -1,4 +1,10 @@
 The guide for setting up and using Anax will be based on IntelliJ, please feel free to use your preferred IDE.
 
 The first step is to create a new project in IntelliJ:
+
 ![image](https://user-images.githubusercontent.com/1307607/66841148-e98a2b00-ef71-11e9-822f-c8860e9656af.png)
+
+Select maven and java SDK 1.8
+
+![image](https://user-images.githubusercontent.com/4051561/66997808-d4311000-f0db-11e9-9e53-2eb3468de1d8.png)
+

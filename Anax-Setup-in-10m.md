@@ -1,11 +1,8 @@
 Table of Contents
 
 1. [Create a parent project](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-parent-project)
-2. [@AnaxTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxtest)
-3. [@AnaxAfterTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxaftertest)
-4. [@AnaxPreCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxprecondition)
-5. [@AnaxPostCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxpostcondition)
-6. [@AnaxTestStep](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxteststep)
+2. [Create a module for the runnable](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-module-for-the-runnable)
+3. [Create a module for the test code](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-module-for-the-test-code)
 
 The guide for setting up and using Anax will be based on IntelliJ, please feel free to use your preferred IDE.
 
@@ -26,7 +23,7 @@ Finalize
 
 ![image](https://user-images.githubusercontent.com/4051561/66998927-c54b5d00-f0dd-11e9-9a5f-13bfc3635dfd.png)
 
-## Create a module for the runnable (chrome, firefox, etc)
+## Create a module for the runnable
 On the newly created project right click and create a new module
 
 ![image](https://user-images.githubusercontent.com/4051561/66999046-faf04600-f0dd-11e9-85bd-accbea521a62.png)

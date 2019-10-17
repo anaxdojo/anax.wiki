@@ -81,7 +81,7 @@ On the parent project, add Anax repository
 </dependencies>
 ```
 
-## Test Cose Configuration
+## Test Case Configuration
 
 ```xml
 <dependencies>

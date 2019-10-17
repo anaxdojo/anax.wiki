@@ -43,8 +43,8 @@ Finalize module creation
 
 ![image](https://user-images.githubusercontent.com/4051561/67000447-84a11300-f0e0-11e9-8cf3-bccb95c7c078.png)
 
-## Configuration
-On the parent project, add anax repository
+## Parent Configuration
+On the parent project, add Anax repository
 
 ```xml
 <repositories>
@@ -58,5 +58,9 @@ On the parent project, add anax repository
         </repository>
 </repositories>
 ```
+
+## Chrome Runnable Configuration
+
+## Test Cose Configuration
 
 

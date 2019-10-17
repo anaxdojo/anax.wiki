@@ -1,5 +1,6 @@
 The guide for setting up and using Anax will be based on IntelliJ, please feel free to use your preferred IDE.
 
+## Create a parent project
 The first step is to create a new project in IntelliJ:
 
 ![image](https://user-images.githubusercontent.com/1307607/66841148-e98a2b00-ef71-11e9-822f-c8860e9656af.png)
@@ -16,6 +17,7 @@ Finalize
 
 ![image](https://user-images.githubusercontent.com/4051561/66998927-c54b5d00-f0dd-11e9-9a5f-13bfc3635dfd.png)
 
+## Create a module for the runnable (chrome, firefox, etc)
 On the newly created project right click and create a new module
 
 ![image](https://user-images.githubusercontent.com/4051561/66999046-faf04600-f0dd-11e9-85bd-accbea521a62.png)
@@ -32,6 +34,7 @@ As before finalize
 
 ![image](https://user-images.githubusercontent.com/4051561/67000132-e9a83900-f0df-11e9-957d-1b2f044fbd32.png)
 
+## Create a module for the test code
 As in previous steps create a maven module for the test code
 
 ![image](https://user-images.githubusercontent.com/4051561/67000342-5ae7ec00-f0e0-11e9-9ab8-973d5376b5e2.png)

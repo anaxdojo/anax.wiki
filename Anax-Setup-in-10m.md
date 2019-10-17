@@ -36,3 +36,8 @@ As in previous steps create a maven module for the test code
 
 ![image](https://user-images.githubusercontent.com/4051561/67000342-5ae7ec00-f0e0-11e9-9ab8-973d5376b5e2.png)
 
+Finalize module creation
+
+![image](https://user-images.githubusercontent.com/4051561/67000447-84a11300-f0e0-11e9-8cf3-bccb95c7c078.png)
+
+

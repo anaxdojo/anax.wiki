@@ -1,6 +1,6 @@
 Table of Contents
 
-1. [Create a parent project](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m##createaparentproject)
+1. [Create a parent project](https://github.com/thanosa75/anax/wiki/Anax-Setup-in-10m#create-a-parent-project)
 2. [@AnaxTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxtest)
 3. [@AnaxAfterTest](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxaftertest)
 4. [@AnaxPreCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxprecondition)

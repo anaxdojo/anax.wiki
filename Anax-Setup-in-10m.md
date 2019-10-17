@@ -8,3 +8,5 @@ Select maven and java SDK 1.8
 
 ![image](https://user-images.githubusercontent.com/4051561/66997808-d4311000-f0db-11e9-9e53-2eb3468de1d8.png)
 
+Select GroupId, ArtifactId and Version
+

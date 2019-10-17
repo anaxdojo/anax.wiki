@@ -61,6 +61,26 @@ On the parent project, add Anax repository
 
 ## Chrome Runnable Configuration
 
+```xml
+<dependencies>
+        <dependency>
+            <groupId>org.anax.framework</groupId>
+            <artifactId>anax-chrome</artifactId>
+            <version>${anax.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.anax.framework</groupId>
+            <artifactId>anax-allure</artifactId>
+            <version>${anax.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.myOrg</groupId>
+            <artifactId>myTestApp</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+    </dependencies>
+```
+
 ## Test Cose Configuration
 
 

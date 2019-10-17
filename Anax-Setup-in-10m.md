@@ -80,6 +80,17 @@ On the parent project, add Anax repository
     </dependency>
 </dependencies>
 ```
+Create a main class with the following code
+
+```java
+@SpringBootApplication(scanBasePackages = {"org.anax.framework"})
+public class MdeUi {
+    public static void main(String[] args) {
+        SpringApplication.run(MdeUi.class);
+    }
+}
+```
+
 
 ## Test Case Configuration
 

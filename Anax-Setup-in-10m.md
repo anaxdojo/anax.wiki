@@ -27,3 +27,12 @@ As before select maven and the same java sdk as the parent project
 On the next screen select ArtifactId (GroupId is already filled inherited from the parent project)
 
 ![image](https://user-images.githubusercontent.com/4051561/67000047-c1b8d580-f0df-11e9-92af-44863a9fe15e.png)
+
+As before finalize
+
+![image](https://user-images.githubusercontent.com/4051561/67000132-e9a83900-f0df-11e9-957d-1b2f044fbd32.png)
+
+As in previous steps create a maven module for the test code
+
+![image](https://user-images.githubusercontent.com/4051561/67000342-5ae7ec00-f0e0-11e9-9ab8-973d5376b5e2.png)
+

@@ -111,7 +111,7 @@ public class MdeUi {
     </dependency>
 </dependencies>
 ```
-Provide access to selenium commands by
+Provide access to selenium commands by injecting to the class
 
 ```java
 @Autowire

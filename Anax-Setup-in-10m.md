@@ -111,4 +111,10 @@ public class MdeUi {
     </dependency>
 </dependencies>
 ```
+Provide access to selenium commands by
 
+```java
+@Autowire
+protected WebController controller;
+```
+ 

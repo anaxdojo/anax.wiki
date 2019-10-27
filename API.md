@@ -10,7 +10,7 @@ In order to use the API maven module the following should be included to the tes
     <version>${project.version}</version>
 </dependency>
 ```
-Use Spring Rest Client (restTemplate) for http requests, by injecting to the class
+Use Spring Rest Client (restTemplate) for http requests, by injecting this the class
 ```java
 @Autowire
 protected RestTemplate restTemplate;

@@ -1,0 +1,1 @@
+Since anax provides a spring boot application parallel testing can be done for example via jenkins pipelines via adding to suites : suite A , suite B to run in parallel

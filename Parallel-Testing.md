@@ -1,6 +1,6 @@
 Since anax provides a spring boot application parallel testing can be done by starting two spring boot applications with different suite name at the same time.
 
-Having to run two suites in parallel: suiteA, suiteB you can achieve it by CI tool- Jenkins pipelines, as:
+Having to run two suites in parallel: suiteA, suiteB you can achieve it via Jenkins pipelines, as:
 
         stage('Run suite  - parallel'){
           steps{
@@ -18,3 +18,5 @@ Having to run two suites in parallel: suiteA, suiteB you can achieve it by CI to
                        }catch(err){sh 'exit 1'}
                    })
                }catch(err){}
+
+**-Danax.keepResults=true** : parameter that point to anax not to delete the allure report files on each suite finish, so as the results of both suites will be included on the exported allure results

@@ -28,4 +28,4 @@ Having to run two suites in parallel: suiteA, suiteB you can achieve it via Jenk
          }
      }
 
-**-Danax.keepResults=true** : parameter that point to anax **NOT** to delete the allure report files on each suite finish, so as the results of both suites will be included on finally the exported allure results
+**-Danax.keepResults=true** : parameter that point to anax **NOT** to delete the allure report files on each suite finish, so as the results of both suites to be included on finally the exported allure results

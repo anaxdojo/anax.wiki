@@ -17,15 +17,15 @@ Having to run two suites in parallel: suiteA, suiteB you can achieve it via Jenk
                      sh 'java -jar -Danax.keepResults=true -Danax.exec.suite=suiteB path_to_jar/*SNAPSHOT.jar'
                   }catch(err){sh 'exit 1'}
                 })
-            }catch(err){}
-          }
+             }catch(err){}
+           }
         }
       }
 
-        post {
-            always {
-                allure includeProperties: false, jdk: '', results: [[path: 'allure-results']]
-            }
-        }
+      post {
+          always {
+             allure includeProperties: false, jdk: '', results: [[path: 'allure-results']]
+         }
+     }
 
 **-Danax.keepResults=true** : parameter that point to anax not to delete the allure report files on each suite finish, so as the results of both suites will be included on the exported allure results

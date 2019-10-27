@@ -10,3 +10,8 @@ In order to use the API maven module the following should be included to the tes
     <version>${project.version}</version>
 </dependency>
 ```
+Provide access to selenium commands by injecting to the class
+```xml
+   @Autowired
+    public  RestTemplate restTemplate;
+```

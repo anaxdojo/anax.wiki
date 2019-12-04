@@ -12,7 +12,7 @@ In order to use the API maven module the following should be included to the tes
 ```
 Use Spring Rest Client (restTemplate) for http requests, by injecting this the class
 ```java
-@Autowire
+@Autowired
 protected RestTemplate restTemplate;
 ```
 Disable screenshot and video functionality , add the following values in your 'application.properties'

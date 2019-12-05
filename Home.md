@@ -24,6 +24,13 @@ For a more detailed and feature full explanation of what Anax is, you need to se
 
 Anax uses custom Annotations to remove any xml configuration or external testing framework dependencies. Head over to the [Anax Annotations](https://github.com/thanosa75/anax/wiki/Anax-Annotations) page to see available annotations and examples of usage.
 
-Anax uses maven modules to execute tests for [Web-based](https://github.com/thanosa75/anax/wiki/Web-Apps) apps, [Desktop](https://github.com/thanosa75/anax/wiki/Decktop-Apps) apps, [API based](https://github.com/thanosa75/anax/wiki/API) tests, and [Cross-browser](https://github.com/thanosa75/anax/wiki/Cross-Browser) testing
+Anax uses maven modules to execute tests for [Web-based](https://github.com/thanosa75/anax/wiki/Web-Apps) apps, [Desktop](https://github.com/thanosa75/anax/wiki/Decktop-Apps) apps, [API based](https://github.com/thanosa75/anax/wiki/API) tests, and [Cross-browser](https://github.com/thanosa75/anax/wiki/Cross-Browser) testing.
+
+The Anax design has various plugin points and the following plugins already exist:
+
+- Reporter plugins: [Allure Reporter](https://github.com/thanosa75/anax/wiki/Allure-Reporter), [Zephyr Reporter](https://github.com/thanosa75/anax/wiki/Zephyr-Reporter). 
+
+More to follow.
+
 
 Various features can be configured by runtime, commandline override commands. The commands are documented in [this page](https://github.com/thanosa75/anax/wiki/Anax-Commandline).

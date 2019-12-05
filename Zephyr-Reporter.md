@@ -55,7 +55,6 @@ compile 'org.anax.framework:anax-zapi:LATEST'
 
 ### Configure the following properties on your project application.properties file
 
-
 A property (default true) can disable ZAPI updates e.g for local tests.
 ```
 zapi.enabled = true
@@ -89,4 +88,16 @@ anax.exec.suite = JIRA_CYCLE_NAME
 Configure the jira project name:
 ```gradle
 jira.project = JIRA_PROJECT
+```
+
+Configure the pattern for dates used in JIRA (this is dependent on JIRA installation):
+```
+zapi.dateformatter.pattern=dd/MM/yy
+```
+
+Configure the code IDs in JIRA for PASS, FAIL and SKIP states (this is dependent on JIRA installation):
+```
+zapi.status.pass.code=1
+zapi.status.fail.code=2
+zapi.status.skip.code=3
 ```

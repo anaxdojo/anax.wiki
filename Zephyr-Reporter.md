@@ -14,7 +14,8 @@ By default, Automated TC are matched on Jira with a Jira Label of each TC and th
 
 To override the behaviour, create a `org.anax.framework.integrations.service.TestCaseToIssueResolver` bean in your project. 
 
-For example: you can override it and search a substring of the Test Case name (like: JiraTCxxx_Add_User)and then find the jira ID issue with issueKey of TCxxx
+For example lets say: you have automated TC(s) with name like: 'JiraTCxxx_Add_User' and you need to substring the name, keep the TCxxx and find the jira-id via issuKey or not via label
+
 To do so you need:
 1. Override `org.anax.framework.integrations.service.TestCaseToIssueResolver` bean
 2. Set key on application property: `jira.search.tc.attribute = issueKey`

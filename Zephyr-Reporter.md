@@ -1,0 +1,92 @@
+# Anax - Zephyr (ZAPI) Plugin
+Include this plugin in order to programmatically update the status of your TCs on Jira via Zephyr API (ZAPI).
+
+## Overview of workings
+The plugin copies a Zephyr Test Cycle (mapped by the suite name as configured via the @AnaxTest annotation) under the specified project (application.properties, see below) from the Zephyr 'Unscheduled' folder to a new or existing version and then on completion, updates its TC status (PASS-FAIL-SKIP).
+
+On fail / skip TC status sceenshot and video will be attached on the execution.
+
+### Matching Test Classes (Anax tests) to JIRA Test Cases
+By default, Automated TC are matched on Jira with a Jira Label of each TC and the name of the test class. The parsing rule used is "convert single '_' to space and double '_' to dash '-' and stop at the ANX token". Example:
+
+1. The current test case, e.g. TC_Find__User_in_Search_ResultsANXTestCase.java gets converted to this string: "TC Find-User in Search Results"
+2. The resolver tries to find a Test case within the copied cycle that has a label with this text. Only one test case must match the search text on the labels found for a test case. 
+
+To override the behaviour, create a `org.anax.framework.integrations.service.TestCaseToIssueResolver` bean in your project. 
+
+### Matching Application version to JIRA Test Cycle
+By default, the ZAPI plugin will try to find out the version of the application, from the home page `anax.target.url`. This page should have somewhere the version of the app being tested. The following parameters  configure the resolver:
+
+```
+#the base url - this is a global Anax configuration property and should point to e.g. the login page.
+anax.target.url=
+#a CSS selector that resolves to the element containing the text. We apply text() to it.
+project.version.selector= 
+#the string prefix to REMOVE from the text (e.g. "Version: ")
+project.version.prefix.replacement= 
+#the string suffix to REMOVE from the text (e.g. "-SNAPSHOT")
+project.version.suffix.replacement= 
+#the string to add to the final value, optionally, if the versions in Zephyr have something like that. Usually it is a project name. 
+jira.project.prefix= 
+```
+The default behaviour is to find a string such as "Version: 3.5.6-SNAPSHOT" and convert it to "JPROJECT 3.5.6"
+Alternatively, the default resolver can be overriden by implementing a `org.anax.framework.integrations.service.AnaxZapiVersionResolver` on your project.
+
+## How to include the Zephyr reporter
+
+### Maven 
+Add the following dependency on your project pox.xml:
+```xml
+     <dependency>
+         <groupId>org.anax.framework</groupId>
+         <artifactId>anax-zapi</artifactId>
+         <version>LATEST</version>
+     </dependency>
+```
+
+### Gradle
+
+Add the following dependency:
+
+Then, add the dependency for Anax-Chrome to your project:
+```gradle
+compile 'org.anax.framework:anax-zapi:LATEST'
+```
+
+### Configure the following properties on your project application.properties file
+
+
+A property (default true) can disable ZAPI updates e.g for local tests.
+```
+zapi.enabled = true
+```
+
+Configure the ZAPI REST API url:
+```
+zapi.url = https://HOST_REQUIRED/rest/zapi/latest/
+```
+
+Configure the JIRA REST API url:
+```
+jira.url = https://HOST_REQUIRED/rest/api/latest
+```
+
+Configure the jira username in order to authenticate the api connection:
+```gradle
+zapi.user = USER
+```
+
+Configure the jira password in order to authenticate the api connection:
+```gradle
+zapi.password = PWD
+```
+
+Configure the suite name that ANAX will execute, should be the same name as the cycle on Jira:
+```gradle
+anax.exec.suite = JIRA_CYCLE_NAME
+```
+
+Configure the jira project name:
+```gradle
+jira.project = JIRA_PROJECT
+```

@@ -17,8 +17,8 @@ To override the behaviour, create a `org.anax.framework.integrations.service.Tes
 For example lets say: you have automated TC(s) with name like: 'JiraTCxxx_Add_User' and you need to substring the name, keep the TCxxx and find the jira-id via issuKey and not via label(default behavior)
 
 To do so you need:
-1. Implement the `org.anax.framework.integrations.service.TestCaseToIssueResolver` bean and override the 'resolveTestCaseToIssue' method that substring the tc name.
-2. Set key on application property: `jira.search.tc.attribute = issueKey` in order the tc maching to jira - issue to be done via the id of jira issue 
+1. Create a class (bean) that implements the `org.anax.framework.integrations.service.TestCaseToIssueResolver` interface and override the 'resolveTestCaseToIssue' method in that way that substring the tc name and returns only the 'xxx' part.
+2. Set key on your project 'application property' file: `jira.search.tc.attribute = issueKey` in order the tc maching to jira - issue to be done via the id of jira issue (xxx).
 
 ### Matching Application version to JIRA Test Cycle
 By default, the ZAPI plugin will try to find out the version of the application, from the home page `anax.target.url`. This page should have somewhere the version of the app being tested. The following parameters  configure the resolver:

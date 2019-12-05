@@ -105,5 +105,5 @@ Configure the code IDs in JIRA for PASS, FAIL and SKIP states (this is dependent
 ```
 zapi.status.pass.code=1
 zapi.status.fail.code=2
-zapi.status.skip.code=3
+zapi.status.skip.code=4
 ```

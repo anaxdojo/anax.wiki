@@ -4,10 +4,12 @@ Include this plugin in order to programmatically update the status of your TCs o
 ## Overview of workings
 The plugin copies a Zephyr Test Cycle (mapped by the suite name as configured via the @AnaxTest annotation) under the specified project (application.properties, see below) from the Zephyr 'Unscheduled' folder to a new or existing version and then on completion, updates its TC status (PASS-FAIL-SKIP).
 
-On fail / skip TC status sceenshot and video will be attached on the execution.
+On fail/skip TC status screenshot and video will be attached on the execution.
+
+In case there are steps in Jira Tc(s) plugin automatically update the status of each step and attach screenshot and video on each failed / skipped test step.
 
 ### Matching Test Classes (Anax tests) to JIRA Test Cases
-By default, Automated TC are matched on Jira with a Jira Label of each TC and the name of the test class. The parsing rule used is "convert single '_' to space and double '_' to dash '-' and stop at the ANX token". Example:
+By default, Automated TC(s) are matched on Jira with a Jira Label of each TC and the name of the test class. The parsing rule used is "convert single '_' to space and double '_' to dash '-' and stop at the ANX token". Example:
 
 1. The current test case, e.g. TC_Find__User_in_Search_ResultsANXTestCase.java gets converted to this string: "TC Find-User in Search Results"
 2. The resolver tries to find a Test case within the copied cycle that has a label with this text. Only one test case must match the search text on the labels found for a test case. 
@@ -63,7 +65,12 @@ compile 'org.anax.framework:anax-zapi:LATEST'
 
 A property (default true) can disable ZAPI updates e.g for local tests.
 ```
-zapi.enabled = true
+zapi.enabled = false
+```
+
+A property (default true) can disable ZAPI test-steps updates e.g want only the tc status update.
+```
+zapi.testSteps.status.update = false
 ```
 
 Configure the ZAPI REST API url:

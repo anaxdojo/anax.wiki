@@ -14,6 +14,11 @@ By default, Automated TC are matched on Jira with a Jira Label of each TC and th
 
 To override the behaviour, create a `org.anax.framework.integrations.service.TestCaseToIssueResolver` bean in your project. 
 
+For example: you can override it and search a substring of the Test Case name (like: JiraTCxxx_Add_User)and then find the jira ID issue with issueKey of TCxxx
+To do so you need:
+1. Override `org.anax.framework.integrations.service.TestCaseToIssueResolver` bean
+2. Set key on application property: `jira.search.tc.attribute = issueKey`
+
 ### Matching Application version to JIRA Test Cycle
 By default, the ZAPI plugin will try to find out the version of the application, from the home page `anax.target.url`. This page should have somewhere the version of the app being tested. The following parameters  configure the resolver:
 

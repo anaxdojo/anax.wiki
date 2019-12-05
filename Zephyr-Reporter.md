@@ -6,7 +6,7 @@ The plugin copies a Zephyr Test Cycle (mapped by the suite name as configured vi
 
 On fail/skip TC status screenshot and video will be attached to the tc execution, description of each no-passed test steps will be reported on the comment section.
 
-Moreover, the plugin automatically updates the status of each **test step**(in case there are any) and attach screenshot and video on each failed/skipped test step execution.
+Moreover, in case of tc with steps , the plugin automatically updates the status of each **test step** and attach screenshot and video on each failed/skipped test step execution.
 Furthermore, the plugin updates the comment of test step execution with the description of each no-passed @AnaxTestStep.
 
 ### Matching Test Classes (Anax tests) to JIRA Test Cases

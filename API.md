@@ -15,7 +15,7 @@ Use Spring Rest Client (restTemplate) for http requests, by injecting this the c
 @Autowired
 protected RestTemplate restTemplate;
 ```
-Disable screenshot and video functionality since there is no browser to capture by adding the following values in your 'application.properties'
+Disable screenshot and video functionality, since there is no browser to capture, by adding the following values in your 'application.properties'
 ```java
 enable.screenshot = false
 enable.video = false

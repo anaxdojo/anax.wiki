@@ -29,6 +29,7 @@ Anax uses maven modules to execute tests for [Web-based](https://github.com/than
 The Anax design has various plugin points and the following plugins already exist:
 
 - Reporter plugins: [Allure Reporter](https://github.com/thanosa75/anax/wiki/Allure-Reporter), [Zephyr Reporter](https://github.com/thanosa75/anax/wiki/Zephyr-Reporter). 
+- Video Recorder plugin: [Video Recorder](https://github.com/thanosa75/anax/wiki/Video-Recording)
 
 More to follow.
 

@@ -100,7 +100,7 @@ anax.exec.suite = JIRA_CYCLE_NAME
 
 Configure the jira project name:
 ```gradle
-jira.project = JIRA_PROJECT
+zapi.jira.project = JIRA_PROJECT
 ```
 
 Configure the pattern for dates used in JIRA (this is dependent on JIRA installation):

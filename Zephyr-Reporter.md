@@ -4,10 +4,9 @@ Include this plugin in order to programmatically update the status of your TCs o
 ## Overview of workings
 The plugin copies a Zephyr Test Cycle (mapped by the suite name as configured via the @AnaxTest annotation) under the specified project (application.properties, see below) from the Zephyr 'Unscheduled' folder to a new or existing version and then on completion, updates its TC status (PASS-FAIL-SKIP).
 
-On fail/skip TC status screenshot and video will be attached to the tc execution, description of each no-passed test steps will be reported on the comment section.
+For test cases in Zephyr without test steps, on Fail/Skip status, the screenshot and/or video will be attached to the TC execution, and the description attribute of the @AnaxTestStep of each not-passed test steps will be appended on the comment field of the test case.
 
-Moreover, in case of tc with steps , the plugin automatically updates the status of each **test step** and attach screenshot and video on each failed/skipped test step execution.
-Furthermore, the plugin updates the comment of test step execution with the description of each no-passed @AnaxTestStep.
+Moreover, in the case of TC with steps, the plugin updates the status of each **test step** and attaches screenshot and video on each failed/skipped test step execution, adding the description of each no-passed @AnaxTestStep as a comment to the TC step.
 
 ### Matching Test Classes (Anax tests) to JIRA Test Cases
 By default, Automated TC(s) are matched on Jira with a Jira Label of each TC and the name of the test class. The parsing rule used is "convert single '_' to space and double '_' to dash '-' and stop at the ANX token". Example:

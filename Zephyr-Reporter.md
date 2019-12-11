@@ -1,7 +1,7 @@
 # Anax - Zephyr (ZAPI) Plugin
 Include this plugin in order to programmatically update the status of your TCs on Jira via Zephyr API (ZAPI).
 
-## Overview of workings
+## Overview
 The plugin copies a Zephyr Test Cycle (mapped by the suite name as configured via the @AnaxTest annotation) under the specified project (application.properties, see below) from the Zephyr 'Unscheduled' folder to a new or existing version and then on completion, updates its TC status (PASS-FAIL-SKIP).
 
 For test cases in Zephyr without test steps, on Fail/Skip status, the screenshot and/or video will be attached to the TC execution, and the description attribute of the @AnaxTestStep of each not-passed test steps will be appended on the comment field of the test case.

@@ -47,7 +47,7 @@ Add the following dependency on your project pox.xml:
 ```xml
      <dependency>
          <groupId>org.anax.framework</groupId>
-         <artifactId>anax-zapi</artifactId>
+         <artifactId>anax-zapi-reporter</artifactId>
          <version>LATEST</version>
      </dependency>
 ```
@@ -67,9 +67,14 @@ In case you need both allure and zephyr plugin, add the following dependency:
 
 Add the following dependency:
 
-Then, add the dependency for Anax-Chrome to your project:
+Dependency for zapi to your project:
 ```gradle
-compile 'org.anax.framework:anax-zapi:LATEST'
+compile 'org.anax.framework:anax-zapi-reporter:LATEST'
+```
+
+Dependency for zapi and allure to your project:
+```gradle
+compile 'org.anax.framework:anax-allurezapi-reporter:LATEST'
 ```
 
 ### Configure the following properties on your project application.properties file

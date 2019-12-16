@@ -52,6 +52,17 @@ Add the following dependency on your project pox.xml:
      </dependency>
 ```
 
+### Maven 
+In case you need both allure and zephyr plugin, add the following dependency:
+```xml
+     <dependency>
+         <groupId>org.anax.framework</groupId>
+         <artifactId>anax-allurezapi-reporter</artifactId>
+         <version>LATEST</version>
+     </dependency>
+```
+
+
 ### Gradle
 
 Add the following dependency:

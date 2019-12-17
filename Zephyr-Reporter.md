@@ -46,7 +46,7 @@ Alternatively, the default resolver can be overriden by implementing a `org.anax
 Add the following dependency on your project pox.xml:
 ```xml
      <dependency>
-         <groupId>org.anax.framework</groupId>
+         <groupId>org.anax.framework.plugins</groupId>
          <artifactId>anax-zapi-reporter</artifactId>
          <version>LATEST</version>
      </dependency>
@@ -56,7 +56,7 @@ Add the following dependency on your project pox.xml:
 In case you need both allure and zephyr plugin, add the following dependency:
 ```xml
      <dependency>
-         <groupId>org.anax.framework</groupId>
+         <groupId>org.anax.framework.plugins</groupId>
          <artifactId>anax-allurezapi-reporter</artifactId>
          <version>LATEST</version>
      </dependency>
@@ -69,12 +69,12 @@ Add the following dependency:
 
 Dependency for zapi to your project:
 ```gradle
-compile 'org.anax.framework:anax-zapi-reporter:LATEST'
+compile 'org.anax.framework.plugins:anax-zapi-reporter:LATEST'
 ```
 
 Dependency for zapi and allure to your project:
 ```gradle
-compile 'org.anax.framework:anax-allurezapi-reporter:LATEST'
+compile 'org.anax.framework.plugins:anax-allurezapi-reporter:LATEST'
 ```
 
 ### Configure the following properties on your project application.properties file

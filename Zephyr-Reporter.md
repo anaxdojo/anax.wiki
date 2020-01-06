@@ -40,6 +40,13 @@ jira.project.prefix=
 The default behaviour is to find a string such as "Version: 3.5.6-SNAPSHOT" and convert it to "JPROJECT 3.5.6"
 Alternatively, the default resolver can be overriden by implementing a `org.anax.framework.integrations.service.AnaxZapiVersionResolver` on your project.
 
+### Add bugs on tc execution 
+By default, the ZAPI plugin will try to find any bug that is defined on tc with the following allure - annotations:
+
+#  @Issue("https://jira.com/browse/PROJECT-xxx")
+   @Issues({@Issue("https://jira.persado.com/browse/GENO-2189"),@Issue("https://jira.persado.com/browse/GENO-2255")})
+
+
 ## How to include the Zephyr reporter
 
 ### Maven 

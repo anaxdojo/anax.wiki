@@ -38,10 +38,10 @@ project.version.suffix.replacement=
 jira.project.prefix= 
 ```
 The default behaviour is to find a string such as "Version: 3.5.6-SNAPSHOT" and convert it to "JPROJECT 3.5.6"
-Alternatively, the default resolver can be overriden by implementing a `org.anax.framework.integrations.service.AnaxZapiVersionResolver` on your project.
+Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.service.AnaxZapiVersionResolver` on your project.
 
 ### Add bugs on tc execution 
-By default, the ZAPI plugin will try to find any bug that is defined on tc upon @AnaxTestStep with the following allure - annotations:
+By default, the ZAPI plugin will try to find any bug that is defined on TC upon @AnaxTestStep with the following allure - annotations:
 
 Supported ones:
 
@@ -60,7 +60,12 @@ Supported ones:
 ```xml
 @Links({@Link("https://jira.com/browse/PROJECT-XXX"),@Link("https://jira.com/browse/PROJECT-YYY")})
 ```
-After the execution the annotated issues/links will be added as bugs on tc execution at the corresponding cycle and version
+After the execution, the annotated issues/links will be added as bugs on TC execution at the corresponding cycle and version.
+Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.service.AnaxIssueAnnotationResolver` on your project.
+
+By default resolver now expected this kind of issue- format:
+https://jira.com/browse/PROJECT-XXX
+and substring the PROJECT-XXX part.
 
 ## How to include the Zephyr reporter
 

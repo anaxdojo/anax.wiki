@@ -44,9 +44,21 @@ Alternatively, the default resolver can be overriden by implementing a `org.anax
 By default, the ZAPI plugin will try to find any bug that is defined on tc with the following allure - annotations:
 
 Supported ones:
-```@Issue("https://jira.com/browse/PROJECT-XXX")
+
+```xml
+@Issue("https://jira.com/browse/PROJECT-XXX")
 ```
-   @Issues({@Issue("https://jira.com/browse/PROJECT-XXX"),@Issue("https://jira.com/browse/PROJECT-YYY")})
+
+```xml
+@Issues({@Issue("https://jira.com/browse/PROJECT-XXX"),@Issue("https://jira.com/browse/PROJECT-YYY")})
+```
+
+```xml
+@Link("https://jira.com/browse/PROJECT-XXX")
+```
+
+```xml
+@Links({@Link("https://jira.com/browse/PROJECT-XXX"),@Link("https://jira.com/browse/PROJECT-YYY")})
 ```
 
 ## How to include the Zephyr reporter

@@ -46,7 +46,6 @@ By default, the ZAPI plugin will try to find any bug that is defined on tc with 
 Supported ones:
 ```@Issue("https://jira.com/browse/PROJECT-XXX")
 ```
-```
    @Issues({@Issue("https://jira.com/browse/PROJECT-XXX"),@Issue("https://jira.com/browse/PROJECT-YYY")})
 ```
 

@@ -58,7 +58,7 @@ Supported ones:
 @Links({@Link("https://jira.com/browse/PROJECT-XXX"),@Link("https://jira.com/browse/PROJECT-YYY")})
 ```
 After the execution, the annotated values of issues/links will be added as bugs on TC execution at the corresponding cycle and version.
-Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.service.AnaxIssueAnnotationResolver` on your project.
+Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.reporting.AnaxIssueAnnotationResolver` on your project.
 
 By default resolver now expect this kind of format on each annotation value:
 https://jira.com/browse/PROJECT-XXX

@@ -40,7 +40,7 @@ jira.project.prefix=
 The default behaviour is to find a string such as "Version: 3.5.6-SNAPSHOT" and convert it to "JPROJECT 3.5.6"
 Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.service.AnaxZapiVersionResolver` on your project.
 
-### Add bugs on tc execution 
+### Matching allure-issues to JIRA execution TC bugs
 By default, the ZAPI plugin will try to find any bug that is defined on TC upon @AnaxTestStep with the following allure - annotations:
 
 Supported ones:

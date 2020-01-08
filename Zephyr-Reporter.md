@@ -40,24 +40,20 @@ jira.project.prefix=
 The default behaviour is to find a string such as "Version: 3.5.6-SNAPSHOT" and convert it to "JPROJECT 3.5.6"
 Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.service.AnaxZapiVersionResolver` on your project.
 
-### Matching allure-issues to JIRA TC execution bugs
-By default, the ZAPI plugin will try to find any bug that is defined on TC upon @AnaxTestStep with the following allure - annotations:
+### Matching issues to JIRA TC execution bugs
+By default, the ZAPI plugin will try to find any bug that is defined on TC upon @AnaxTestStep with the following anax annotations @AnaxIssues:
 
-Supported ones:
+like:
 
 ```xml
-@Issue("https://jira.com/browse/PROJECT-XXX")
+@AnaxIssues(issueNames = {"https://jira.com/browse/PROJECT-XXX","https://jira.com/browse/PROJECT-YYY"})
+@AnaxTestStep(description = "Verify") {
+    public void test_step1() throws Exception{
+        Assert.isTrue(1==2);
+    }
 ```
-```xml
-@Issues({@Issue("https://jira.com/browse/PROJECT-XXX"),@Issue("https://jira.com/browse/PROJECT-YYY")})
-```
-```xml
-@Link("https://jira.com/browse/PROJECT-XXX")
-```
-```xml
-@Links({@Link("https://jira.com/browse/PROJECT-XXX"),@Link("https://jira.com/browse/PROJECT-YYY")})
-```
-After the execution, the values of these annotations (issues/links) will be added as bugs on TC execution at the corresponding cycle and version.
+
+After the execution, the values of AnaxIssues annotation will be added as bugs on TC execution at the corresponding cycle and version.
 Alternatively, the default resolver can be overridden by implementing an `org.anax.framework.integrations.reporting.AnaxIssueAnnotationResolver` on your project.
 
 By default resolver now expect this kind of format on each annotation value:

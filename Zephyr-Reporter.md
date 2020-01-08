@@ -48,9 +48,9 @@ like:
 ```xml
 @AnaxIssues(issueNames = {"https://jira.com/browse/PROJECT-XXX","https://jira.com/browse/PROJECT-YYY"})
 @AnaxTestStep(description = "Verify") {
-    public void test_step1() throws Exception{
-        Assert.isTrue(1==2);
-    }
+public void test_step1() throws Exception{
+       Assert.isTrue(1==2);
+}
 ```
 
 After the execution, the values of AnaxIssues annotation will be added as bugs on TC execution at the corresponding cycle and version.

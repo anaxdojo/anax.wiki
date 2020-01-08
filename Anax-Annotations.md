@@ -6,6 +6,7 @@ Table of Contents
 4. [@AnaxPreCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxprecondition)
 5. [@AnaxPostCondition](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxpostcondition)
 6. [@AnaxTestStep](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxteststep)
+7. [@AnaxIssues](https://github.com/thanosa75/anax/wiki/Anax-Annotations#anaxIssues)
 
 
 
@@ -120,3 +121,14 @@ public void test_step6(TestDataObj myDataObj){
 * datasupplier is a Service class (Spring bean) that implements the DataSupplier interface (see [Data Supplier](https://github.com/thanosa75/anax/wiki/Data-Supplier)
 
 The concept of DataProvider and DataSupplier is discussed in detail in the relevant pages. 
+
+## @AnaxIssues
+This annotation is used to add bugs on reporting and on the tc execution at zira
+
+Example:
+```java
+    @AnaxIssues(issueNames = {"https://jira.persado.com/browse/PROJ-XXX","https://jira.persado.com/browse/PROJ-YYY"})
+    @AnaxTestStep(description = "Verify")
+    public void test_step1() throws Exception{
+        Assert.isTrue(1==2);
+    }

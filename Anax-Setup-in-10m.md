@@ -74,12 +74,12 @@ On the parent project, add Anax repository
     <dependency>
         <groupId>org.anax.framework</groupId>
         <artifactId>anax-chrome</artifactId>
-        <version>${anax.version}</version>
+        <version>LATEST</version>
     </dependency>
     <dependency>
         <groupId>org.anax.framework.plugins</groupId>
         <artifactId>anax-allure-reporter</artifactId>
-        <version>${anax.version}</version>
+        <version>LATEST</version>
     </dependency>
     <dependency>
         <groupId>org.myOrg</groupId>
@@ -96,7 +96,7 @@ On the parent project, add Anax repository
     <dependency>
         <groupId>org.anax.framework</groupId>
         <artifactId>anax-core</artifactId>
-        <version>${anax.version}</version>
+        <version>LATEST</version>
     </dependency>
 </dependencies>
 ```

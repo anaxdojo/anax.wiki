@@ -88,7 +88,20 @@ On the parent project, add Anax repository
     </dependency>
 </dependencies>
 ```
-Create a main class with the following code
+
+## Test Code Configuration
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.anax.framework</groupId>
+        <artifactId>anax-core</artifactId>
+        <version>${anax.version}</version>
+    </dependency>
+</dependencies>
+```
+
+Create a main class with the following code under the "Runnable configuration" module
 
 ```java
 @SpringBootApplication(scanBasePackages = {"org.anax.framework","org.myOrg"})

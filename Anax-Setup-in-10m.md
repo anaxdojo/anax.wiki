@@ -112,17 +112,6 @@ public class MdeUi {
 }
 ```
 
-## Test Case Configuration
-
-```xml
-<dependencies>
-    <dependency>
-        <groupId>org.anax.framework</groupId>
-        <artifactId>anax-core</artifactId>
-        <version>${anax.version}</version>
-    </dependency>
-</dependencies>
-```
 Provide access to selenium commands by injecting to the class
 
 ```java

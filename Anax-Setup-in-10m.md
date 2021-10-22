@@ -78,8 +78,8 @@ On the parent project, add Anax repository
         <version>${anax.version}</version>
     </dependency>
     <dependency>
-        <groupId>org.anax.framework</groupId>
-        <artifactId>anax-allure</artifactId>
+        <groupId>org.anax.framework.plugins</groupId>
+        <artifactId>anax-allure-reporter</artifactId>
         <version>${anax.version}</version>
     </dependency>
     <dependency>

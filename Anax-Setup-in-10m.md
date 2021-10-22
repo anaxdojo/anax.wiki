@@ -14,7 +14,7 @@ The first step is to create a new project in IntelliJ:
 
 ![image](https://user-images.githubusercontent.com/1307607/66841148-e98a2b00-ef71-11e9-822f-c8860e9656af.png)
 
-Select maven and java SDK 1.8
+Select maven and java SDK 
 
 ![image](https://user-images.githubusercontent.com/4051561/66997808-d4311000-f0db-11e9-9e53-2eb3468de1d8.png)
 
@@ -57,14 +57,13 @@ On the parent project, add Anax repository
 
 ```xml
 <repositories>
-    <repository>
-        <snapshots>
-            <enabled>false</enabled>
-        </snapshots>
-        <id>bintray-thanosa75-maven</id>
-        <name>bintray</name>
-        <url>https://dl.bintray.com/thanosa75/maven</url>
-    </repository>
+  <repository>
+     <id>github</id>
+     <name>GitHub Anax</name>
+     <url>https://maven.pkg.github.com/anaxdojo/anax</url>
+     <releases><enabled>true</enabled></releases>
+     <snapshots><enabled>true</enabled></snapshots>
+  </repository>
 </repositories>
 ```
 
@@ -84,7 +83,7 @@ On the parent project, add Anax repository
     </dependency>
     <dependency>
         <groupId>org.myOrg</groupId>
-        <artifactId>myTestApp</artifactId>
+        <artifactId>chromeTest</artifactId>
         <version>1.0-SNAPSHOT</version>
     </dependency>
 </dependencies>
@@ -92,7 +91,7 @@ On the parent project, add Anax repository
 Create a main class with the following code
 
 ```java
-@SpringBootApplication(scanBasePackages = {"org.anax.framework"})
+@SpringBootApplication(scanBasePackages = {"org.anax.framework","org.myOrg"})
 public class MdeUi {
     public static void main(String[] args) {
         SpringApplication.run(MdeUi.class);

@@ -1,8 +1,9 @@
 The development/release process has changed and now works with Github packages. To use the latest release, follow instructions as per the README on the project repository.
 
 ## Preparing for new development
-New development should be created as a branch out of `develop` branch. Use prefix `feature/` and a suitable name, eg. `feature/selenium10`
-Develop is always on a SNAPSHOT release, and the feature branch should also be in a snapshot version although you may choose to change it to something that does not clash with the develop one. 
+New development should be created as a branch out of `develop` branch. Use prefix `feature/` and a suitable name, eg. `feature/selenium10`.
+
+`develop` branch is always on a SNAPSHOT release, and the feature branch(es) should also be in a snapshot version although you may choose to change it to something that does not clash with the develop one - if necessary. 
 
 When complete, the feature branch should be a new MR for develop and this will merge changes back to the develop branch 👌 
 

@@ -4,9 +4,9 @@
 
 Options:
 
--**Dspring.profiles.active** = provide spring active profile (in case there is any)
+-**Dspring.profiles.active** : provide spring active profile (in case there is any)
 
--**Danax.keepResults** = true = keep results during parallel suite execution
+-**Danax.keepResults** = true : keeps results during parallel suite execution
 
 -**Danax.exec.suite** = <suite_name> to run
 

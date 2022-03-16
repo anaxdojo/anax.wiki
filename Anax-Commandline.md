@@ -1,8 +1,12 @@
-//todo 
--Danax.keepResults=true -Danax.exec.suite=suiteB
+`java -jar -Dspring.profiles.active=<Profile> -Danax.keepResults=true -Danax.exec.suite=<Suite_Name> <YOUR_PROJECT>target/<YOUR_PROJECT>*.jar
+`
 
-url  <-base url for testing
 
-video recorder
+Options:
 
-suite name (pass for parallel test link and selective (regression / etc suites running in CI tools)
+-**Dspring.profiles.active** = provide spring active profile (in case there is any)
+
+-**Danax.keepResults** = true = keep results during parallel suite execution
+
+-**Danax.exec.suite** = <suite_name> to run
+
